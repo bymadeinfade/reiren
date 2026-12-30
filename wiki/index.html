@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>레이렌 위키</title>
+<meta name="claude:search" content="인생 시뮬레이션 게임 『레이렌』의 백과사전. 나라와 도시, 학교, 직업, 은행과 환율, 주식시장, 기업을 문서로 정리했고, 검색하거나 목차와 링크를 눌러 문서를 오가며 읽는다. 게임 위키, 설정집, 백과사전.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14181e);--ink:light-dark(#191d23,#e6e9ee);--sub:light-dark(#5b6470,#a3adba);--line:light-dark(#d4dae1,#333b46);--soft:light-dark(#f1f4f7,#1d232b);--link:light-dark(#0a55b8,#8db9ff);--bar:light-dark(#143f8a,#11326c);--sea:#bfd6e6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 'IBM Plex Sans KR','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start}:focus-visible{outline:3px solid #d8434a;outline-offset:2px}
+.in{max-width:1120px;margin:0 auto;padding-inline:16px}i{font-style:normal}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bar);color:#fff}header .in{display:flex;align-items:center;gap:12px;height:60px}
+header .logo{display:flex;align-items:center;gap:9px;color:#fff;font-weight:700;font-size:18px;flex:none}header .logo img{width:40px;height:27px;border-radius:3px;object-fit:cover}header .logo:hover{text-decoration:none}
+.find{position:relative;flex:1;max-width:440px;margin-inline-start:auto}.find input{width:100%;height:44px;border:0;border-radius:6px;padding:0 14px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.find ul{position:absolute;inset-inline:0;top:50px;margin:0;padding:6px;list-style:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 32px rgb(0 20 50/.25);max-height:60vh;overflow:auto}.find li a{display:block;padding:9px 10px;border-radius:4px;color:var(--ink)}.find li a:hover,.find li a.on{background:var(--soft);text-decoration:none}.find li small{color:var(--sub);margin-inline-start:8px}.find li p{margin:0;padding:10px;color:var(--sub)}
+#rnd{flex:none;height:44px;padding:0 14px;border-radius:6px;background:rgb(255 255 255/.16)}
+@media(max-width:600px){header .logo span{display:none}#rnd{padding:0 10px}}
+</style>
+<header><div class="in"><a class="logo" href="#main" aria-label="레이렌 위키 대문"><img src="flag.png" alt=""><span>레이렌 위키</span></a><div class="find"><input id="q" type="search" placeholder="문서 검색" aria-label="문서 검색" autocomplete="off"><ul id="hit" hidden></ul></div><button id="rnd">무작위</button></div></header>
+<style>
+.sea{background:var(--sea)}.sea .in{position:relative;padding:0;max-width:860px}.map{position:relative}.map img{display:block;width:100%;height:auto}
+.map a{position:absolute;width:6.5%;min-width:26px;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%}.map a:hover{background:rgb(255 255 255/.45)}
+.hi{padding-block:28px 6px}.hi h1{font-size:38px;line-height:1.15;margin:0 0 8px}.hi p{margin:0;max-width:62ch}
+.new{margin:20px 0 0;padding:14px 18px;background:var(--soft);border-inline-start:0}.cat{border-top:2px solid var(--ink);margin-top:28px;padding-top:12px}.cat h2{font-size:21px;margin:0 0 6px}.cat h2 small{font-size:15px;color:var(--sub);font-weight:400;margin-inline-start:6px}.cat div{display:flex;flex-wrap:wrap;gap:0 18px}.cat a{padding:8px 0}
+.doc{padding-block:26px 40px}.kind{color:var(--sub);margin:0}.doc h1{font-size:34px;line-height:1.2;margin:2px 0 4px}.also{color:var(--sub);font-size:15px;margin:0 0 18px}
+.box{border:1px solid var(--line);margin:0 0 20px;font-size:15px}.box b{display:block;text-align:center;padding:10px;background:var(--c);color:var(--ci);font-size:18px}.box img{display:block;margin:14px auto;width:132px;border-radius:4px;border:1px solid var(--line)}.box dl{margin:0;display:grid;grid-template-columns:7.2em minmax(0,1fr)}.box dt,.box dd{margin:0;padding:8px 12px;border-top:1px solid var(--line)}.box dt{background:var(--soft);font-weight:500}
+@media(min-width:820px){.box{float:inline-end;width:330px;margin-inline-start:28px}}
+.toc{display:inline-block;max-width:100%;border:1px solid var(--line);background:var(--soft);padding:12px 20px 14px 18px;margin:8px 0 6px}.toc summary{font-weight:700;cursor:pointer}.toc button{display:block;color:var(--link);padding:4px 0}.toc button.s{padding-inline-start:20px}.toc i{color:var(--sub)}
+.doc h2{font-size:25px;line-height:1.35;border-bottom:1px solid var(--line);margin:34px 0 12px}.doc h2 button{width:100%;font-weight:700;padding:4px 0 7px}.doc h2 i,.doc h3 i{color:var(--link)}.doc h2 button::after{content:'접기';float:inline-end;font-size:14px;font-weight:400;color:var(--sub);line-height:36px}.doc h2 [aria-expanded=false]::after{content:'펼치기'}.doc h3{font-size:19px;margin:24px 0 8px}.doc p{margin:0 0 12px;max-width:72ch}.doc ul,.doc ol{margin:0 0 14px;padding-inline-start:24px}.doc li{margin-bottom:4px;max-width:70ch}
+.tb{overflow-x:auto;margin:6px 0 18px}table{border-collapse:collapse;font-size:15px;line-height:1.55}.tb.w table{min-width:560px}th,td{border:1px solid var(--line);padding:8px 13px;text-align:start;vertical-align:top}thead th{background:var(--soft);font-weight:700;white-space:nowrap}tbody th{font-weight:500}@media(max-width:600px){table{font-size:14px}th,td{padding:7px 9px}.tb:not(.w) table{width:100%}}
+.nav{clear:both;border:1px solid var(--line);margin-top:28px;font-size:15px}.nav h2{all:unset;display:block;padding:9px 14px;background:var(--soft);font-weight:700}.nav div{padding:8px 14px 12px;display:flex;flex-wrap:wrap;gap:2px 16px}.nav a,.nav b{padding:5px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px;padding-block:18px 32px}footer p{margin:0}
+</style>
+<main id="v"></main>
+<footer><div class="in"><p id="ft"></p></div></footer>
+<script src="docs.js"></script>
+<script>{
+const W=window.WIKI,DS=W.d,$=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)],BY=Object.fromEntries(DS.map(d=>[d.id,d])),V=$('#v'),E=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const CATS=[['게임','진행 방식과 기본 규칙'],['나라','레이렌 연방과 도시'],['학교','중학교부터 대학원까지'],['직업','되는 길과 급여'],['사람','관계와 겉모습'],['사업','가게에서 상장까지'],['경제','돈, 은행, 세금'],['투자','주식과 금융 상품'],['기업','그룹과 회사'],['스포츠','프로 리그와 선수']];
+const DOT={'레이렌 (수도)':[718,485],라피엔:[1034,357],프리마엘:[1238,437],베라노스:[1160,581],오토니온:[831,380],인비에르:[1139,285],테그오드:[949,559],베르니아:[1021,493],에스티오:[955,697],헤르벤:[826,559],이베르나:[865,452],해연:[331,577],하루노:[768,687],청람:[558,621],고요:[366,464],미레시마:[208,351],페리테리아:[564,358],라비아드:[932,250],아이페리아:[585,483],티르페온:[350,318],이타리에:[695,326]};
+const ink=c=>{const n=parseInt(c.slice(1),16);return (n>>16)*.3+(n>>8&255)*.59+(n&255)*.11>150?'#191d23':'#fff'},A=d=>`<a href="#${d.id}">${E(d.t)}</a>`;
+function home(){document.title='레이렌 위키';V.innerHTML=`<div class="sea"><div class="in"><div class="map"><img src="map.jpg" width="1400" height="972" alt="레이렌 연방 전도. 네 주와 수도, 도시 21곳">${Object.entries(DOT).map(([t,[x,y]])=>{const d=DS.find(d=>d.t===t);return `<a href="#${d.id}" aria-label="${t}" title="${t}" style="left:${x/14}%;top:${y/9.72}%"></a>`}).join('')}</div></div></div><div class="in"><div class="hi"><h1>레이렌 위키</h1><p>인생 시뮬레이션 게임 『레이렌』의 백과사전이다. 문서 ${DS.length}개가 있으며, 지도의 도시를 누르면 그 도시의 문서가 열린다.</p></div><p class="new"><b>${W.v}에서 바뀐 문서</b> ${['seed','game','groups','singles','patch'].map(i=>A(BY[i])).join(', ')}</p>${CATS.map(([c,s])=>`<section class="cat"><h2>${c}<small>${s}</small></h2><div>${DS.filter(d=>d.c===c).map(A).join('')}</div></section>`).join('')}</div>`}
+function show(d){document.title=d.t+' - 레이렌 위키';const b=d.b,c=b&&(b[2]==='fed'?'#143f8a':b[2]),also=d.a.filter(x=>!d.t.includes(x)).slice(0,8),same=DS.filter(x=>x.c===d.c),rel=d.r.filter(i=>BY[i]&&BY[i].c!==d.c).map(i=>BY[i]);
+V.innerHTML=`<article class="in doc"><p class="kind">분류: <a href="#main">${d.c}</a></p><h1>${E(d.t)}</h1>${also.length?`<p class="also">다른 이름과 다루는 내용: ${also.map(E).join(', ')}</p>`:'<p class="also"></p>'}${b?`<aside class="box" style="--c:${c};--ci:${ink(c)}"><b>${E(b[0])}</b>${d.id==='federation'?'<img src="flag.png" alt="레이렌 국기">':''}<dl>${b[1].map(([k,v])=>`<dt>${E(k)}</dt><dd>${v}</dd>`).join('')}</dl></aside>`:''}${d.l}${d.toc.length>1?`<details class="toc" open><summary>목차</summary>${d.toc.map(([n,t])=>`<button data-go="s${n.replace('.','-')}"${n.includes('.')?' class="s"':''}><i>${n}.</i> ${E(t)}</button>`).join('')}</details>`:''}${d.h}<nav class="nav" aria-label="같은 분류의 문서"><h2>${d.c}</h2><div>${same.map(x=>x===d?`<b>${E(x.t)}</b>`:A(x)).join('')}</div></nav>${rel.length?`<nav class="nav" aria-label="이 문서를 가리키는 문서"><h2>이 문서를 가리키는 다른 분류의 문서</h2><div>${rel.map(A).join('')}</div></nav>`:''}</article>`;
+$$('[data-go]').forEach(e=>e.onclick=()=>{const t=document.getElementById(e.dataset.go),s=t.closest('section'),o=$('h2 button',s);if(o.getAttribute('aria-expanded')==='false')o.click();t.scrollIntoView()});$$('.doc section>h2 button').forEach(e=>e.onclick=()=>{const o=e.getAttribute('aria-expanded')==='true';e.setAttribute('aria-expanded',!o);e.closest('section').lastElementChild.hidden=o})}
+function route(){const d=BY[location.hash.slice(1)];d?show(d):home();scrollTo(0,0);shut()}
+// 검색: 제목, 다른 이름, 초성, 본문
+const CH='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ',nz=t=>t.toLowerCase().replace(/\s/g,'');
+// 한글을 치는 도중의 글자(텐ㅋ, 텤)와 초성도 맞춘다. 100 같음, 80 앞, 70 앞(치는 중), 60 포함, 40 포함(치는 중)
+const FIN = ' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ', syl = (c) => { const n = c ? c.charCodeAt(0) - 44032 : -1; return n >= 0 && n < 11172 ? n : -1; }, same = (a, b, last, nx) => { if (a === b) return 1; const m = syl(b); if (m < 0) return 0; if (CH.includes(a)) return CH[m / 588 | 0] === a; if (!last) return 0; const s = syl(a); if (s < 0) return 0; const f = s % 28; if (!f) return s === m - m % 28; return s - f === m && syl(nx) >= 0 && CH[syl(nx) / 588 | 0] === FIN[f]; };
+const rank = (name, q) => { const n = nz(name), s = nz(q); if (!s) return 0; if (n === s) return 100; if (n.startsWith(s)) return 80; const at = (i) => { for (let j = 0; j < s.length; j++) if (!n[i + j] || !same(s[j], n[i + j], j === s.length - 1, n[i + j + 1])) return 0; return 1; }; if (at(0)) return 70; if (n.includes(s)) return 60; for (let i = 1; i <= n.length - s.length; i++) if (at(i)) return 40; return 0; };
+const IX=DS.map(d=>({d,k:[d.t,...d.a].map(t=>[t]),x:nz((d.l+d.h).replace(/<[^>]+>/g,' '))})),q=$('#q'),hit=$('#hit');let sel=0,res=[];
+function shut(){hit.hidden=true}
+function search(){const s=nz(q.value);if(!s){shut();return}const only=/^[ㄱ-ㅎ]+$/.test(s);res=[];for(const o of IX){let best=0,as='';for(const [t] of o.k){const v=rank(t,s);const w=v&&t===o.d.t?v+5:v;if(w>best){best=w;as=t}}if(!best&&!only&&s.length>1&&o.x.includes(s)){best=10;as='본문에 나옴'}if(best)res.push([best,o.d,as])}res.sort((a,b)=>b[0]-a[0]);res=res.slice(0,12);sel=0;hit.innerHTML=res.length?res.map(([,d,a],i)=>`<li><a href="#${d.id}" class="${i?'':'on'}">${E(d.t)}<small>${a===d.t?d.c:E(a)}</small></a></li>`).join(''):'<li><p>찾는 문서가 없다. 다른 낱말로 검색해 볼 수 있다.</p></li>';hit.hidden=false}
+q.oninput=q.onkeyup=e=>{if(q.value!==q.last){q.last=q.value;search()}};q.addEventListener('compositionend',search);q.onfocus=search;q.onkeydown=e=>{const L=$$('a',hit);if(e.key==='Enter'&&res[sel]){location.hash=res[sel][1].id;q.blur();q.value='';shut()}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=Math.max(0,Math.min(L.length-1,sel+(e.key==='ArrowDown'?1:-1)));L.forEach((a,i)=>a.classList.toggle('on',i===sel));L[sel]&&L[sel].scrollIntoView({block:'nearest'})}else if(e.key==='Escape')shut()};
+hit.onclick=()=>{q.value='';shut()};document.addEventListener('click',e=>{if(!e.target.closest('.find'))shut()});$('#rnd').onclick=()=>{location.hash=DS[Math.random()*DS.length|0].id};
+$('#ft').textContent=`게임 버전 ${W.v}을 기준으로 한다. 회사, 인물, 기관은 모두 가상이며, 숫자는 시험하면서 바뀔 수 있다. 숨은 규칙과 공략은 싣지 않는다.`;addEventListener('hashchange',route);route();
+}</script></body></html>
