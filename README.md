@@ -1,7 +1,8 @@
-# 레이렌
+# MIFS
 
-태평양의 섬나라에서 중학생으로 시작해 한 사람의 인생을 사는 PC 게임이에요.
+사라지는 찰나를, 영원한 잔향으로. 게임을 만드는 Made In Fade Studio의 홈페이지예요.
 
-- 홈페이지: https://bymadeinfade.github.io/reiren/
-- 위키: https://bymadeinfade.github.io/reiren/wiki/
-- 설치 파일: [Reiren-Setup.exe](https://github.com/bymadeinfade/reiren/releases/latest/download/Reiren-Setup.exe) (윈도우 10 이상 64비트)
+- `index.html`: MIFS 홈페이지
+- `reiren/`: 첫 작품 레이렌의 소개와 위키
+- `launcher.json`, `reiren/launcher.json`: 런처의 최신 버전. 런처가 이 숫자를 보고 새 런처를 알려 줌
+- `get.js`: 다운로드 버튼을 가장 최근에 올린 런처에 연결
